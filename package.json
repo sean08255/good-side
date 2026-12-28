@@ -1,0 +1,36 @@
+{
+  "name": "good-side",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Online booking, walk-ins and reports for a barbershop",
+  "scripts": {
+    "dev": "vite",
+    "demo": "vite build --mode demo && vite preview --mode demo",
+    "build": "tsc && vite build",
+    "start": "node server/node.ts",
+    "test": "node test/times.ts && node test/api.ts",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/libre-franklin": "^6.0.1",
+    "@fontsource/alfa-slab-one": "^6.0.1",
+    "@fontsource/oleo-script": "^6.0.0",
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0"
+  }
+}

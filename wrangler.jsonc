@@ -1,0 +1,8 @@
+{
+  "name": "good-side",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./dist", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "good-side", "database_id": "local", "migrations_dir": "migrations" }]
+}
